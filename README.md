@@ -12,7 +12,13 @@ I work between business strategy and software development.
 
 ## 🚀 Projects
 
-- **[CampusSave]**: platform for student offers, with a React website, a Flutter mobile app and a Node.js/Express REST API connected to Firebase. I built the dashboards for the three user profiles (student, merchant, administrator).
+- **[CampusSave]**: platform for student offers, with a React website, a Flutter mobile app and a Node.js/Express REST API connected to Firebase.
 - **[Keep Cool Gym]**: gym website built with Laravel, with authentication, a membership/subscription flow and a coach booking system.
-- **[Purchase Intention Prediction]**: Python notebook comparing several supervised Machine Learning algorithms on the Online Shoppers Purchasing Intention dataset.
+- **[SwitchTech]**: e-commerce website built with Laravel (PHP, Blade, MySQL). Features: [catalogue, panier, commandes, espace admin].
+- **[Eshop]**: e-commerce website built with Laravel (PHP, Blade, MySQL). Features: [catalogue, panier, commandes, espace admin].
+
+## 📫 Contact
+
+- Email: shaymachaouali87@gmail.com
+- LinkedIn: [www.linkedin.com/in/shayma-chaouali-essec]
 
